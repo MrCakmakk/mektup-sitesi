@@ -266,7 +266,7 @@ cron.schedule('0 9 * * *', async () => {
 });
 
 // ─── SUNUCU BAŞLAT ────────────────────────────────────────────────────────
-app.listen(PORT, () => {
+app.listen(PORT, "0.0.0.0", () => {
   console.log(`\n✉️  Gelecekteki "Ben"e Mektup sunucusu çalışıyor`);
   console.log(`   http://localhost:${PORT}\n`);
   console.log(`   Cron job: Her gün saat 09:00'da mektuplar kontrol edilecek.`);
